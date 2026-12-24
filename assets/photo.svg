@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff9dbb"/><stop offset=".55" stop-color="#c2185b"/><stop offset="1" stop-color="#3d0f24"/>
+    </linearGradient>
+    <radialGradient id="r" cx=".5" cy=".35" r=".7">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".28"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="800" fill="url(#g)"/>
+  <rect width="600" height="800" fill="url(#r)"/>
+  <g fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M300 500c-70-52-118-92-118-146 0-40 30-70 68-70 26 0 42 14 50 28 8-14 24-28 50-28 38 0 68 30 68 70 0 54-48 94-118 146z"/>
+  </g>
+  <text x="300" y="620" font-family="Segoe UI, Tahoma, sans-serif" font-size="26" fill="#fff" fill-opacity=".7" text-anchor="middle">مكان صورتكم</text>
+</svg>
